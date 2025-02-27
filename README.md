@@ -1,7 +1,7 @@
 # 💫 About Me:
 **Cybersecurity Enthusiast | Aspiring Penetration Tester & Red Teamer**
 
-I am a university student with a focus on cybersecurity, specializing in penetration testing, red teaming, and offensive security. My goal is to build expertise in identifying vulnerabilities, simulating advanced cyber-attacks, and contributing to the improvement of digital security. I am committed to continuous learning and applying practical skills in real-world scenarios.
+I am a university student with a focus on cybersecurity, specializing in penetration testing, red teaming, and offensive security. My goal is to build expertise in identifying vulnerabilities, simulating advanced cyber-attacks, and contributing to the improvement of digital security. I am committed to continuous learning and applying practical skills in real-world scenarios, eJPT Certified.
 
 ### Key Areas of Focus:
 - **Penetration Testing** (Web, Network, System)
@@ -15,7 +15,7 @@ I am a university student with a focus on cybersecurity, specializing in penetra
 
 ### Currently Working On:
 - Gaining practical experience through CTF challenges (Hack The Box, TryHackMe).
-- Pursuing certifications including **OSCP** and **eJPT** to further my professional growth.
+- Pursuing certifications including **OSCP** and beyond to further my professional growth.
 - Contributing to open-source security projects and research in offensive security.
 
 I am always open to opportunities for collaboration, mentorship, and skill development within the cybersecurity community.
