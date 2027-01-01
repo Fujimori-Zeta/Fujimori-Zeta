@@ -1,37 +1,69 @@
-# 💫 About Me:
-**Cybersecurity Enthusiast | Aspiring Penetration Tester & Red Teamer**
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile.svg">
+  <img src="assets/banner.svg" width="100%" alt="Zeta, also known as Nyx. Security research and systems engineering.">
+</picture>
 
-I am a university student with a focus on cybersecurity, specializing in penetration testing, red teaming, and offensive security. My goal is to build expertise in identifying vulnerabilities, simulating advanced cyber-attacks, and contributing to the improvement of digital security. I am committed to continuous learning and applying practical skills in real-world scenarios, eJPT Certified.
+## About me
 
-### Key Areas of Focus:
-- **Penetration Testing** (Web, Network, System)
-- **Red Teaming & Adversary Simulation**
-- **Vulnerability Assessment & Exploitation**
-- **Digital Forensics**
-- **Reverse Engineering**
-- **Security Tools**: Burp Suite, Metasploit, Nmap, Wireshark, and many more
-- **Scripting & Automation**: Python, Bash, PowerShell
-- **Operating Systems**: Linux, Windows
+I'm a B.Tech Computer Science student working in offensive security and systems programming. I take software apart to learn how it fails, and I build tools that make the next investigation faster.
 
-### Currently Working On:
-- Gaining practical experience through CTF challenges (Hack The Box, TryHackMe).
-- Pursuing certifications including **OSCP** and beyond to further my professional growth.
-- Contributing to open-source security projects and research in offensive security.
+Most of my practice is in web and mobile application security, Active Directory, reverse engineering and digital forensics. I also write CTF challenges for other people to break. I'm eJPT certified and working toward OSCP.
 
-I am always open to opportunities for collaboration, mentorship, and skill development within the cybersecurity community.
+## Current focus
 
-## 🌐 Socials:
+- **Security research:** finding, validating and clearly documenting vulnerabilities in web and mobile applications
+- **Systems programming:** low-level tooling in Rust, C and C++ on Linux and Windows
+- **AI agents:** automating the repetitive parts of security and engineering work
+- **Blockchain security:** smart contracts and zero-knowledge proofs for private identity
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)  ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) 
-# 📊 GitHub Stats:
-![](https://github-readme-streak-stats.herokuapp.com/?user=Fujimori-Zeta&theme=shadow_red&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Fujimori-Zeta&theme=shadow_red&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img src="assets/section-dividers/divider-1.svg" width="100%" alt="">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+## Technical arsenal
 
----
-[![](https://visitcount.itsvg.in/api?id=Fujimori-Zeta&icon=5&color=1)](https://visitcount.itsvg.in)
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/arsenal-mobile.svg">
+  <img src="assets/arsenal.svg" width="100%" alt="Languages: Python, Rust, C, C++, Bash, Go, Solidity, JavaScript, Java, PowerShell, HTML5. Security: Burp Suite, Metasploit, Nmap, Wireshark, Tor, iptables. Frameworks: TensorFlow, Pandas, Matplotlib, PyQt, Hardhat. Platforms: Linux, Windows, Active Directory, Ethereum, Git, GitHub.">
+</picture>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Featured projects
+
+<p align="center">
+  <img src="assets/project-cards/journalist-verification.svg" width="400" alt="Journalist verification: prove a journalist is credible without revealing who they are. Contract prototype built; the zero-knowledge layer is at the design stage. Solidity, Hardhat, zk-SNARK design.">
+  <a href="https://github.com/Fujimori-Zeta/acer-nitro-fan"><img src="assets/project-cards/forcanitro.svg" width="400" alt="ForcaNitro: fan control for the Acer Nitro AN515-58, with custom curves, temperature targets and a crash watchdog. Python, PyQt6."></a>
+  <a href="https://github.com/Fujimori-Zeta/covert-channel"><img src="assets/project-cards/covert-channel-lab.svg" width="400" alt="Covert Channel Detection Lab: models hidden data in DNS, ICMP, HTTP headers and file metadata, and measures how often detection rules catch it. Python."></a>
+  <a href="https://github.com/Fujimori-Zeta/Aegis"><img src="assets/project-cards/aegis.svg" width="400" alt="Aegis: command-line website check covering SSL certificates, HTTP security headers and signs of phishing. Python."></a>
+  <a href="https://github.com/Fujimori-Zeta/PrivNet"><img src="assets/project-cards/privnet.svg" width="400" alt="PrivNet: routes a Linux machine's traffic and DNS through Tor. A Python 3 port of toriptables2."></a>
+  <a href="https://github.com/Fujimori-Zeta/WandaVision"><img src="assets/project-cards/ctf-challenges.svg" width="400" alt="CTF challenge design: reverse engineering and OSINT challenges written for Chakravyuh."></a>
+</p>
+
+**Repositories:** [ForcaNitro](https://github.com/Fujimori-Zeta/acer-nitro-fan), [Covert Channel Detection Lab](https://github.com/Fujimori-Zeta/covert-channel), [Aegis](https://github.com/Fujimori-Zeta/Aegis), [PrivNet](https://github.com/Fujimori-Zeta/PrivNet)<br>
+**CTF challenges:** [WandaVision](https://github.com/Fujimori-Zeta/WandaVision), [Triskelion Breach](https://github.com/Fujimori-Zeta/Triskelion-Breach), [easyyyyyPWD](https://github.com/Fujimori-Zeta/Utkrishta-24)
+
+<img src="assets/section-dividers/divider-2.svg" width="100%" alt="">
+
+## Achievements
+
+| Event | Result |
+| :-- | :-- |
+| HackTheBreach 2025 | 1st place |
+| NCIIPC-AICTE Pentathon 2025 | 10th, all-India grand finale |
+| Amazon AppSec CTF 2025 | Qualified, APAC |
+| HTB Cyber Apocalypse 2025 | Competed |
+| TryHackMe | Previously ranked in the top 1% |
+
+## Certification
+
+**eJPT**, Junior Penetration Tester, INE Security
+
+## GitHub activity
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stats-mobile.svg">
+  <img src="assets/stats.svg" width="100%" alt="GitHub activity: total contributions, current and longest streak, contributions per week, and languages by code size.">
+</picture>
+
+<img src="assets/section-dividers/divider-3.svg" width="100%" alt="">
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/pranavkz/) is the best way to reach me, and my lab work is on [Hack The Box](https://profile.hackthebox.com/profile/019e117e-b0c9-7029-9e93-0aeb024a67f1). I'm open to collaboration, research and CTF teams.
